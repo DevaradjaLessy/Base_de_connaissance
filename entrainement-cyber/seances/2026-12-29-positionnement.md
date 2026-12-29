@@ -23,4 +23,14 @@ Règles lues de haut en bas, la première qui correspond s'applique :
 
 Le poste `10.0.10.25` peut-il ouvrir une session RDP sur le serveur RH ? Pourquoi ? Que corriger ?
 
+**Réponse :** reportée, à reprendre (fatigue). Pas encore notée.
+- Première réponse fausse : règle la plus précise choisie au lieu de la première qui correspond.
+- Compris avec indices : la règle 1 s'applique, donc le RDP passe.
+- Reste à trouver : la correction des règles.
+
+**Point fort relevé (hors barème) :** a remarqué seul qu'un utilisateur ne devrait pas pouvoir modifier la configuration IP (moindre privilège).
+
+## Question 3/10 : Windows / AD
+Une personne quitte l'entreprise ce soir. Que faire de son compte Active Directory : le supprimer ou le désactiver ? Pourquoi ?
+
 **Réponse :** en attente
