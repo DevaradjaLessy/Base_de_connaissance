@@ -33,4 +33,14 @@ Le poste `10.0.10.25` peut-il ouvrir une session RDP sur le serveur RH ? Pourquo
 ## Question 3/10 : Windows / AD
 Une personne quitte l'entreprise ce soir. Que faire de son compte Active Directory : le supprimer ou le désactiver ? Pourquoi ?
 
+**Réponse :** désactiver, puis supprimer après un délai (6 mois ou 1 an) fixé avec les RH et la DSI ; permet de réactiver si la personne revient.
+
+**Note : 8/10**
+- Juste : désactivation, suppression différée, règle décidée avec les RH et la DSI.
+- Manque : la raison sécurité (SID, traces, accès aux données) et les actions immédiates (sessions ouvertes, VPN, messagerie, groupes, comptes partagés).
+
+## Question 4/10 : Windows / AD
+Dossier partagé `Compta`. Partage : « Tout le monde » en Contrôle total. NTFS : groupe `GG_Compta` en Lecture.
+Marie, membre de `GG_Compta` uniquement, ouvre un fichier par le réseau. Peut-elle le modifier ? Pourquoi ?
+
 **Réponse :** en attente
