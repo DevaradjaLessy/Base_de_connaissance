@@ -43,4 +43,15 @@ Une personne quitte l'entreprise ce soir. Que faire de son compte Active Directo
 Dossier partagé `Compta`. Partage : « Tout le monde » en Contrôle total. NTFS : groupe `GG_Compta` en Lecture.
 Marie, membre de `GG_Compta` uniquement, ouvre un fichier par le réseau. Peut-elle le modifier ? Pourquoi ?
 
+**Réponse :** lecture seule, ni modification ni renommage, car seuls les droits de `GG_Compta` s'appliquent à Marie.
+
+**Note : 7/10**
+- Juste : le résultat, et le lien entre groupe et droits.
+- Manque : la règle. Par le réseau, partage et NTFS se cumulent et le plus restrictif l'emporte. Marie a aussi le Contrôle total du partage via « Tout le monde ».
+
+## Question 5/10 : Linux
+Script lancé chaque nuit par `root` :
+`-rwxrwxrwx 1 root root 512 /opt/scripts/backup.sh`
+Que signifient ces droits, quel est le risque, et que corriger ?
+
 **Réponse :** en attente
