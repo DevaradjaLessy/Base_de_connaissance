@@ -15,4 +15,5 @@
 | Gouvernance | à évaluer |
 
 ## Erreurs à revoir en rappel
-_Aucune pour l'instant._
+- Masques et blocs d'adresses : vérifier que la passerelle est dans le réseau du poste (Q1, 2026-12-29)
+- Distinguer panne DNS et panne de passerelle avec deux pings (Q1, 2026-12-29)
