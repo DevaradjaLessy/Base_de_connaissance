@@ -54,4 +54,21 @@ Script lancé chaque nuit par `root` :
 `-rwxrwxrwx 1 root root 512 /opt/scripts/backup.sh`
 Que signifient ces droits, quel est le risque, et que corriger ?
 
+**Réponse (avec indice) :** droits complets ; un simple utilisateur peut lire, exécuter et modifier le script.
+
+**Note : 4/10**
+- Juste : sens de `rwx`, tout le monde peut modifier le script.
+- Manque : la conséquence (le code ajouté est exécuté par `root` la nuit suivante : élévation de privilèges) et la correction (`chmod 700`, dossier parent protégé, contrôle du contenu).
+
+## Question 6/10 : Linux et logs
+Extrait de `/var/log/auth.log` :
+```
+Dec 29 02:14:01 srv-web sshd[2101]: Failed password for admin from 203.0.113.45 port 51122 ssh2
+Dec 29 02:14:03 srv-web sshd[2101]: Failed password for admin from 203.0.113.45 port 51122 ssh2
+Dec 29 02:14:05 srv-web sshd[2104]: Failed password for admin from 203.0.113.45 port 51130 ssh2
+[... 240 lignes identiques ...]
+Dec 29 02:22:47 srv-web sshd[2391]: Accepted password for admin from 203.0.113.45 port 52418 ssh2
+```
+Que s'est-il passé, et quelle est la première action ?
+
 **Réponse :** en attente
